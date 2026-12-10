@@ -1,6 +1,9 @@
 # Machine-specific SDK path
 local.properties
 
+# Maintainer release signing key; must never be committed.
+keystore/
+
 # Gradle / Android build outputs
 .gradle/
 build/

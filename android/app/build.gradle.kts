@@ -2,6 +2,14 @@ plugins {
     id("com.android.application")
 }
 
+// Maintainer release signing: keystore/ holds release.jks + password.txt locally,
+// both gitignored. On a fresh clone without these files, release builds stay
+// unsigned and the rest of the build is unaffected.
+val releaseKeystore = rootProject.file("keystore/release.jks")
+val releasePasswordFile = rootProject.file("keystore/password.txt")
+val hasReleaseSigning = releaseKeystore.exists() && releasePasswordFile.exists()
+val keystorePassword = if (hasReleaseSigning) releasePasswordFile.readText().trim() else ""
+
 android {
     namespace = "local.airgesture"
     compileSdk = 36
@@ -28,9 +36,23 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    signingConfigs {
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = releaseKeystore
+                storePassword = keystorePassword
+                keyAlias = "airgesture"
+                keyPassword = keystorePassword
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
+            if (hasReleaseSigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
         }
     }
 }
