@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">手势刷视频助手</string>
+    <string name="accessibility_description">隔空手势识别：摄像头识别手型（伸出手指数编码方向：1 指上滑、2 指下滑、3 指左滑、4 指右滑，握拳不触发），仅对你在应用内选择的生效 App 注入滑动，未选择的 App 一律不响应。</string>
+    <string name="accessibility_summary">对用户选择的生效 App 手势触发滑屏</string>
+
+    <string name="notification_channel">隔空手势识别</string>
+    <string name="notification_title">手势刷视频助手正在识别手势</string>
+    <string name="notification_text">在已选择的生效 App 内通过手势滑屏</string>
+    <string name="notification_text_paused">已暂停识别（灭屏或未在生效 App 内），返回生效 App 自动恢复</string>
+
+    <string name="intro">对着摄像头比出手型即可控制刷视频：伸出 1 根手指上滑、2 根下滑、3 根左滑、4 根右滑，握拳不触发。在下方选择需要生效的 App。</string>
+    <string name="gesture_legend">1 指 ↑ 上滑　2 指 ↓ 下滑　3 指 ← 左滑　4 指 → 右滑</string>
+    <string name="a11y_status_on">无障碍服务已开启</string>
+    <string name="a11y_status_off">无障碍服务未开启</string>
+    <string name="a11y_status_hint_on">点击下方按钮可查看系统无障碍设置</string>
+    <string name="a11y_status_hint_off">点击下方按钮进入系统设置，再依次选择：已下载的应用 → 手势刷视频助手 → 打开开关</string>
+    <string name="btn_a11y_open">开启无障碍设置</string>
+    <string name="btn_a11y_close">关闭无障碍设置</string>
+    <string name="btn_start">启动手势识别</string>
+    <string name="btn_stop">停止手势识别</string>
+    <string name="label_runtime">运行状态</string>
+    <string name="label_last_event">最近触发</string>
+    <string name="permission_camera_required">需要相机权限才能识别手势，请先授权</string>
+
+    <string name="label_grace">暂停宽限期</string>
+    <string name="grace_hint">离开生效 App 后相机继续运行的时长，期内返回不会断电重启；灭屏始终立即暂停</string>
+    <string name="grace_immediate">立即</string>
+    <string name="grace_seconds">%d 秒</string>
+    <string name="grace_minutes">%d 分钟</string>
+
+    <string name="label_allowed_apps">生效应用</string>
+    <string name="allowed_empty">暂未选择，点击下方按钮添加</string>
+    <string name="btn_add_app">＋ 添加应用</string>
+    <string name="btn_remove">移除</string>
+    <string name="picker_title">选择生效应用</string>
+    <string name="picker_subtitle">勾选的 App 才会接收手势滑动，推荐项已置顶</string>
+    <string name="recommended_tag">推荐</string>
+</resources>

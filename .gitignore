@@ -1,0 +1,9 @@
+# Hand landmark model is downloaded separately (see CLAUDE.md), never committed.
+models/*.task
+
+# Local scratch space (temp files go to the repo-root tmp/ directory)
+tmp/
+
+# Python bytecode caches
+__pycache__/
+*.pyc

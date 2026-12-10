@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  No static packageNames filter: the service receives window-state events from every
+  package so the camera gate can track the foreground app by event (polling the root
+  node blocks for the platform 5s timeout on null-root windows like the launcher).
+  Injection stays allow-list only: AirGestureAccessibilityService.onGestureEvent still
+  runs the runtime AppScope gate, so non-allowed apps can never receive a swipe.
+  Only window-state changes are needed; window content is never read.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_description"
+    android:isAccessibilityTool="false"
+    android:notificationTimeout="200"
+    android:settingsActivity=".MainActivity"
+    android:summary="@string/accessibility_summary" />

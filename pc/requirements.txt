@@ -1,0 +1,6 @@
+# Python 3.12; mediapipe ships cp312 wheels since 0.10.14.
+# Install into the dedicated air_gesture conda env, not base: mediapipe pins
+# protobuf below 5 and pulls opencv-contrib-python, both clashing with base.
+mediapipe>=0.10.14
+opencv-contrib-python
+numpy

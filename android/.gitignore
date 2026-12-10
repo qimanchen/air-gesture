@@ -1,0 +1,20 @@
+# Machine-specific SDK path
+local.properties
+
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+
+# Native / model artifacts fetched during the MediaPipe integration step
+app/libs/
+app/src/main/assets/*.task
+app/src/main/assets/sample_hand.jpg
+app/src/main/jniLibs/
+
+# IDE
+.idea/
+*.iml
+.cxx/
